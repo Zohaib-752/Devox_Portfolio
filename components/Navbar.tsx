@@ -19,10 +19,10 @@ export default function Navbar() {
         {/* Zone 1: Single-line Wordmark */}
         <a
           href="#top"
-          className="font-display text-xl font-semibold text-on-surface uppercase tracking-tight whitespace-nowrap shrink-0 hover:text-primary transition-colors"
+          className="font-display text-xl font-semibold text-on-surface uppercase tracking-tight whitespace-nowrap shrink-0 hover:text-primary transition-colors group/logo"
         >
           Dev
-          <span className="text-primary hover:text-white transition-colors">
+          <span className="text-primary group-hover/logo:text-white transition-colors">
             ox
           </span>
         </a>
