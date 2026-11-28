@@ -1,43 +1,43 @@
-import type { Metadata } from 'next';
-import { Space_Grotesk, Work_Sans, JetBrains_Mono } from 'next/font/google';
-import './globals.css';
+import type { Metadata } from "next";
+import { Space_Grotesk, Work_Sans, JetBrains_Mono } from "next/font/google";
+import "./globals.css";
 
 const spaceGrotesk = Space_Grotesk({
-  subsets: ['latin'],
-  weight: ['500', '600', '700'],
-  variable: '--font-space-grotesk',
-  display: 'swap',
+  subsets: ["latin"],
+  weight: ["500", "600", "700"],
+  variable: "--font-space-grotesk",
+  display: "swap",
 });
 
 const workSans = Work_Sans({
-  subsets: ['latin'],
-  weight: ['400', '500'],
-  variable: '--font-work-sans',
-  display: 'swap',
+  subsets: ["latin"],
+  weight: ["400", "500"],
+  variable: "--font-work-sans",
+  display: "swap",
 });
 
 const jetbrainsMono = JetBrains_Mono({
-  subsets: ['latin'],
-  weight: ['400', '500', '700'],
-  variable: '--font-jetbrains-mono',
-  display: 'swap',
+  subsets: ["latin"],
+  weight: ["400", "500", "700"],
+  variable: "--font-jetbrains-mono",
+  display: "swap",
 });
 
 export const metadata: Metadata = {
-  title: 'Zohaib — React & Laravel Developer Portfolio',
+  title: "Devox — Full Stack Developer Portfolio",
   description:
-    'Independent React & Laravel developer building reliable full-stack web applications, modern frontends, and custom WordPress CMS platforms.',
+    "Independent Full Stack Developer building reliable full-stack web applications, modern frontends, and custom WordPress CMS platforms.",
   openGraph: {
-    title: 'Zohaib — React & Laravel Developer Portfolio',
+    title: "Devox — Full Stack Developer Portfolio",
     description:
-      'Independent React & Laravel developer building reliable full-stack web applications, modern frontends, and custom WordPress CMS platforms.',
-    type: 'website',
+      "Independent Full Stack Developer building reliable full-stack web applications, modern frontends, and custom WordPress CMS platforms.",
+    type: "website",
   },
   twitter: {
-    card: 'summary_large_image',
-    title: 'Zohaib — React & Laravel Developer Portfolio',
+    card: "summary_large_image",
+    title: "Devox — Full Stack Developer Portfolio",
     description:
-      'Independent React & Laravel developer building reliable full-stack web applications, modern frontends, and custom WordPress CMS platforms.',
+      "Independent Full Stack Developer building reliable full-stack web applications, modern frontends, and custom WordPress CMS platforms.",
   },
 };
 

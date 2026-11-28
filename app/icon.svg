@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="44 44 424 424">
+  <defs>
+    <linearGradient id="braceGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e4e4e4" />
+      <stop offset="100%" stop-color="#c4c4c4" />
+    </linearGradient>
+    <linearGradient id="boltGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#bbf354" />
+      <stop offset="100%" stop-color="#96e026" />
+    </linearGradient>
+  </defs>
+
+  
+  <rect x="48" y="48" width="416" height="416" rx="96" ry="96" fill="#080808" stroke="#9be32b" stroke-width="6" />
+
+  
+  <path fill="url(#braceGrad)" d="M202 128 H178 C144 128 128 144 128 178 V206 C128 224 118 232 98 232 V264 C118 264 128 272 128 290 V318 C128 352 144 368 178 368 H202 V338 H182 C164 338 158 332 158 314 V286 C158 266 150 255 135 248 C150 241 158 230 158 210 V182 C158 164 164 158 182 158 H202 Z" />
+
+  
+  <path fill="url(#braceGrad)" d="M310 128 H334 C368 128 384 144 384 178 V206 C384 224 394 232 414 232 V264 C394 264 384 272 384 290 V318 C384 352 368 368 334 368 H310 V338 H330 C348 338 354 332 354 314 V286 C354 266 362 255 377 248 C362 241 354 230 354 210 V182 C354 164 348 158 330 158 H310 Z" />
+
+  
+  <polygon fill="url(#boltGrad)" points="286,104 322,104 232,276 232,226 225,226" />
+  <polygon fill="url(#boltGrad)" points="300,206 300,264 307,264 238,392 204,392" />
+
+  
+  <g fill="none" stroke="#9ee42c" stroke-width="9" stroke-linecap="square" stroke-linejoin="miter">
+    <circle cx="206" cy="192" r="11" />
+    <polyline points="206,204 206,236 222,236" />
+
+    <circle cx="206" cy="304" r="11" />
+    <polyline points="206,292 206,256 222,256" />
+  </g>
+
+  
+  <g fill="none" stroke="#9ee42c" stroke-width="9" stroke-linecap="square" stroke-linejoin="miter">
+    <circle cx="322" cy="192" r="11" />
+    <polyline points="322,204 322,236 308,236" />
+
+    <circle cx="322" cy="304" r="11" />
+    <polyline points="322,292 322,256 308,256" />
+  </g>
+</svg>

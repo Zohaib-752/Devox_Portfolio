@@ -21,7 +21,10 @@ export default function Navbar() {
           href="#top"
           className="font-display text-xl font-semibold text-on-surface uppercase tracking-tight whitespace-nowrap shrink-0 hover:text-primary transition-colors"
         >
-          Dev<span className="text-primary">ox</span>
+          Dev
+          <span className="text-primary hover:text-white transition-colors">
+            ox
+          </span>
         </a>
 
         {/* Zone 2: Clean single-line navigation links */}
