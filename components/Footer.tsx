@@ -1,7 +1,16 @@
 export default function Footer() {
   const links = [
-    { label: "GitHub", href: "", external: true },
-    { label: "Email", href: "", external: false },
+    { label: "GitHub", href: "https://github.com/Zohaib-752", external: true },
+    {
+      label: "Email",
+      href: "mailto:zohaib.zikar752@gmail.com",
+      external: true,
+    },
+    {
+      label: "Instagram",
+      href: "https://www.instagram.com/devoxcode/",
+      external: true,
+    },
     { label: "WhatsApp", href: "", external: true },
     { label: "Projects", href: "#work", external: false },
   ].filter((link) => link.href.trim());

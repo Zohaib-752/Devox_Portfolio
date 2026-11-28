@@ -5,6 +5,7 @@ import {
   Mail,
   MessageSquare,
 } from "lucide-react";
+import { SiInstagram } from "@icons-pack/react-simple-icons";
 
 const WORK_PRINCIPLES = [
   "Clear and straightforward communication",
@@ -19,13 +20,20 @@ const CHANNELS = [
     value: "zohaib.zikar752@gmail.com",
     href: "mailto:zohaib.zikar752@gmail.com",
     icon: Mail,
-    external: false,
+    external: true,
   },
   {
     label: "GitHub Profile",
-    value: "",
-    href: "",
+    value: "Zohaib-752",
+    href: "https://github.com/Zohaib-752",
     icon: Code2,
+    external: true,
+  },
+  {
+    label: "Instagram Profile",
+    value: "devoxcode",
+    href: "https://instagram.com/devoxcode",
+    icon: SiInstagram,
     external: true,
   },
   {
