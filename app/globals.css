@@ -1,0 +1,68 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@theme inline {
+  --color-surface: #131412;
+  --color-surface-lowest: #0d0e0d;
+  --color-surface-low: #1b1c1a;
+  --color-surface-card: #1f201e;
+  --color-surface-high: #292a28;
+  --color-surface-highest: #343533;
+  --color-on-surface: #e4e2de;
+  --color-on-surface-variant: #c6c8b2;
+  --color-secondary: #c6c7c3;
+  --color-outline: #8f937e;
+  --color-outline-variant: #454837;
+  --color-primary: #d9f96d;
+  --color-primary-container: #bddc54;
+  --color-on-primary: #293500;
+  --color-on-primary-container: #293500;
+
+  --font-display: var(--font-space-grotesk), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-work-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #131412;
+    color: #e4e2de;
+  }
+
+  body {
+    background-color: #131412;
+    color: #e4e2de;
+    overscroll-behavior: none;
+  }
+}
+
+.blueprint-pattern {
+  background-image:
+    radial-gradient(rgba(217, 249, 109, 0.1) 1px, transparent 1px),
+    radial-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+  background-size: 24px 24px, 12px 12px;
+}
+
+/* Custom subtle scrollbar for lightbox thumbnail strip */
+.thumb-scrollbar::-webkit-scrollbar {
+  height: 4px;
+}
+
+.thumb-scrollbar::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.thumb-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(189, 220, 84, 0.35);
+  border-radius: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
