@@ -1,20 +1,80 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Personal Portfolio Website
 
-# Run and deploy your AI Studio app
+A modern, responsive personal portfolio website built with Next.js, showcasing projects, technical skills, and web development experience. The website uses structured local content and data to display portfolio information and is configured for static export.
 
-This contains everything you need to run your app locally.
+## Features
 
-View your app in AI Studio: https://ai.studio/apps/36f9335e-1f4b-4d34-91ec-1086842cbe5a
+- Responsive portfolio layout
+- Projects showcase
+- Technical skills and expertise
+- Professional introduction
+- Structured content using local data and constants
+- Modern and clean user interface
+- Static site generation for deployment
 
-## Run Locally
+## Tech Stack
 
-**Prerequisites:**  Node.js
+- Next.js
+- React.js
+- JavaScript (ES6+)
+- Tailwind CSS
+- Lucide React
 
+## Getting Started
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+### Prerequisites
+
+- Node.js
+- npm
+
+### Installation
+
+1. Clone the repository:
+
+```bash
+git clone YOUR_REPOSITORY_URL
+```
+
+2. Navigate to the project directory:
+
+```bash
+cd YOUR_PROJECT_FOLDER
+```
+
+3. Install dependencies:
+
+```bash
+npm install
+```
+
+4. Start the development server:
+
+```bash
+npm run dev
+```
+
+Open http://localhost:3000 in your browser.
+
+## Production Build
+
+Generate the static production export:
+
+```bash
+npm run build
+```
+
+The exported website is generated in the `out` directory when Next.js static export is configured.
+
+## Deployment
+
+The static website can be deployed using platforms such as Vercel or other static hosting providers.
+
+## Developer
+
+**Zohaib M. Zikar**
+
+Full-Stack Web Developer
+
+GitHub: https://github.com/Zohaib-752
+
+Portfolio: https://devox-portfolio-six.vercel.app/
